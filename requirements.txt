@@ -1,0 +1,5 @@
+import numpy -> Require numpy
+import pandas -> Requires pandas
+import matplotlib.pyplot -> matplotlib
+from sklearn.. ->Requires scikit-learn
+random, time, os, sys ->Built in python libraries 
